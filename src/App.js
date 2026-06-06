@@ -42,6 +42,9 @@ class App extends Component {
       mobileNo,
       isFavorite: false,
     }
+    this.setState(prevState => ({
+      contactsList: [...prevState.contactsList, newContact],
+    }))
   }
 
   onChangeMobileNo = event => {
