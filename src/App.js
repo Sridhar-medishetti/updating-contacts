@@ -1,5 +1,5 @@
 import {Component} from 'react'
-import{v4 as uuidv4} from 'uuid'
+import {v4 as uuidv4} from 'uuid'
 
 import ContactItem from './components/ContactItem'
 
@@ -35,6 +35,13 @@ class App extends Component {
 
   onAddContact = event => {
     event.preventDefault()
+    const {name, mobileNo} = this.state
+    const newContact = {
+      id: uuidv4(),
+      name,
+      mobileNo,
+      isFavorite: false,
+    }
   }
 
   onChangeMobileNo = event => {
